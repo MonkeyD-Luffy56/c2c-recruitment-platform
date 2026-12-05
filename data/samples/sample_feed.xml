@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Example C2C Requirements Feed</title>
+    <link>https://feeds.example.com/c2c</link>
+    <description>Fictitious sample feed for testing the RSS importer.</description>
+    <item>
+      <title>Java Microservices Developer - C2C - Irving, TX</title>
+      <link>https://feeds.example.com/c2c/1001?utm_source=rss</link>
+      <guid>https://feeds.example.com/c2c/1001</guid>
+      <pubDate>Fri, 04 Dec 2026 14:00:00 GMT</pubDate>
+      <description><![CDATA[<p><b>Location:</b> Irving, TX (Hybrid)</p>
+<p>12 month contract, C2C accepted. Java 17, Spring Boot, Kafka, AWS.</p>
+<p>Send profiles to <a href="mailto:hiring.team@example.com">hiring.team@example.com</a></p>
+<p>Thanks,<br/>Anita Rao</p>]]></description>
+    </item>
+    <item>
+      <title>Snowflake Data Engineer (Remote, US)</title>
+      <link>https://feeds.example.com/c2c/1002</link>
+      <guid>https://feeds.example.com/c2c/1002</guid>
+      <pubDate>Fri, 04 Dec 2026 12:30:00 GMT</pubDate>
+      <description><![CDATA[Remote role for US-based consultants. Corp-to-corp OK.
+Snowflake, dbt, Airflow, Python. Email: tom.baker@example.org]]></description>
+    </item>
+    <item>
+      <title>Salesforce Admin - W2 only</title>
+      <link>https://feeds.example.com/c2c/1003</link>
+      <guid>https://feeds.example.com/c2c/1003</guid>
+      <pubDate>Thu, 03 Dec 2026 09:15:00 GMT</pubDate>
+      <description><![CDATA[W2 only, no C2C. Salesforce Admin in Atlanta, GA. Apply through our portal.]]></description>
+    </item>
+  </channel>
+</rss>

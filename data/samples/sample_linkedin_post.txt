@@ -1,0 +1,13 @@
+#hiring We are hiring a Senior React Developer 🚀
+
+Location: Phoenix, AZ (Hybrid, 3 days onsite)
+Duration: 12+ months
+Engagement: C2C / W2
+
+Must have: React 18, TypeScript, Redux Toolkit, Next.js, Jest.
+Nice to have: GraphQL, Node.js.
+
+No bench sales please. Share resumes with daniel.kim@example.com
+
+Thanks,
+Daniel Kim

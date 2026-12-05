@@ -1,0 +1,14 @@
+Subject: $reply_subject
+$greeting
+
+Following up on my note about $candidate_name for your $job_title opening. $value_proposition
+
+$candidate_first_name is still available ($availability), and I've re-attached the resume for convenience. Would a quick call this week work for you?
+
+Best regards,
+$sender_name
+$sender_company_line$sender_phone_line$sender_email
+
+--
+$postal_address
+$optout_line

@@ -1,0 +1,55 @@
+{
+  "_comment": "Fictitious sample candidates for testing. Replace with real profiles only with each candidate's authorization.",
+  "candidates": [
+    {
+      "slug": "jane_doe",
+      "name": "Jane Doe",
+      "email": "jane.doe@example.com",
+      "phone": "555-019-2834",
+      "linkedin_url": "https://www.linkedin.com/in/example-jane-doe",
+      "location": "Dallas, TX",
+      "open_to_relocation": true,
+      "work_authorization": "H1B",
+      "availability": "Immediate",
+      "experience_years": 8,
+      "primary_role": "Java Developer",
+      "target_roles": ["Java Developer", "Java Full Stack Developer", "Backend Engineer"],
+      "skills": ["Java", "Spring Boot", "Microservices", "REST APIs", "Kafka", "PostgreSQL", "AWS", "Docker", "Kubernetes", "Hibernate"],
+      "resumes": ["clients/jane_doe/Jane_Doe_Resume.docx"],
+      "exclusion_keywords": ["android", "salesforce"],
+      "notes": "Prefers backend-heavy roles."
+    },
+    {
+      "slug": "arjun_mehta",
+      "name": "Arjun Mehta",
+      "email": "arjun.mehta@example.com",
+      "phone": "555-014-7720",
+      "location": "Jersey City, NJ",
+      "open_to_relocation": false,
+      "work_authorization": "GC EAD",
+      "availability": "2 weeks",
+      "experience_years": 10,
+      "primary_role": "Data Engineer",
+      "target_roles": ["Data Engineer", "Big Data Engineer", "ETL Developer"],
+      "skills": ["Python", "SQL", "Apache Spark", "PySpark", "Airflow", "Snowflake", "Databricks", "AWS Glue", "Kafka", "dbt"],
+      "resumes": ["clients/arjun_mehta/Arjun_Mehta_Resume.docx"],
+      "exclusion_keywords": ["power bi developer", "tableau developer"]
+    },
+    {
+      "slug": "maria_lopez",
+      "name": "Maria Lopez",
+      "email": "maria.lopez@example.com",
+      "phone": "555-011-4409",
+      "location": "Austin, TX",
+      "open_to_relocation": true,
+      "work_authorization": "US Citizen",
+      "availability": "Immediate",
+      "experience_years": 6,
+      "primary_role": "React Developer",
+      "target_roles": ["React Developer", "Frontend Engineer", "UI Developer"],
+      "skills": ["React", "TypeScript", "JavaScript", "Redux", "Next.js", "HTML", "CSS", "Node.js", "Jest", "GraphQL"],
+      "resumes": ["clients/maria_lopez/Maria_Lopez_Resume.pdf"],
+      "exclusion_keywords": ["angular only"]
+    }
+  ]
+}

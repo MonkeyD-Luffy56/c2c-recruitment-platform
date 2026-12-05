@@ -1,0 +1,6 @@
+{
+  "_comment": "Copy to data/feeds.json and replace with real RSS/Atom feed URLs you are allowed to read. Local file paths are resolved against the project folder.",
+  "feeds": [
+    {"name": "example_c2c", "url": "data/samples/sample_feed.xml"}
+  ]
+}

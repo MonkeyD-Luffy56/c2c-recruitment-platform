@@ -1,0 +1,101 @@
+{
+  "_comment": "Fictitious job records covering relevant, non-US, bench-marketing and W2-only cases. Used by `main.py seed` and by the filter tests.",
+  "jobs": [
+    {
+      "external_id": "sample-001",
+      "url": "https://jobs.example.com/posts/sample-001",
+      "title": "Senior Java Developer (C2C)",
+      "company": "Example Tech Partners",
+      "location": "Dallas, TX (Hybrid)",
+      "employment_type": "Contract",
+      "contact_name": "Priya Sharma",
+      "contact_email": "priya.sharma@example.com",
+      "posted_at": "2026-12-04T15:00:00+00:00",
+      "description": "Hiring a Senior Java Developer for a 12+ month contract in Dallas, TX. C2C is fine. Must have Java 17, Spring Boot, Microservices, Kafka and AWS. PostgreSQL experience preferred. Send resumes to priya.sharma@example.com."
+    },
+    {
+      "external_id": "sample-002",
+      "url": "https://jobs.example.com/posts/sample-002",
+      "title": "Data Engineer - Spark/Snowflake",
+      "company": "Northwind Analytics",
+      "location": "Remote (USA)",
+      "employment_type": "Contract",
+      "contact_name": "Kevin Brooks",
+      "contact_email": "kevin.brooks@example.org",
+      "posted_at": "2026-12-04T13:30:00+00:00",
+      "description": "Remote US contract, Corp to Corp accepted. Looking for a Data Engineer with PySpark, Airflow, Snowflake and dbt. Databricks is a plus. Email kevin.brooks@example.org with rate and availability."
+    },
+    {
+      "external_id": "sample-003",
+      "url": "https://jobs.example.com/posts/sample-003",
+      "title": "React Developer",
+      "company": "Contoso Digital",
+      "location": "Austin, TX",
+      "employment_type": "Contract",
+      "contact_name": "Lisa Chen",
+      "contact_email": "lisa.chen@example.net",
+      "posted_at": "2026-12-03T18:10:00+00:00",
+      "description": "6 month C2C contract for a React Developer onsite in Austin, TX. Strong TypeScript, Redux and Next.js required. GraphQL nice to have. Reach me at lisa.chen@example.net."
+    },
+    {
+      "external_id": "sample-004",
+      "url": "https://jobs.example.com/posts/sample-004",
+      "title": "Java Developer",
+      "company": "Globex Services",
+      "location": "Pune, India",
+      "employment_type": "Contract",
+      "contact_name": "Rahul Verma",
+      "contact_email": "rahul.verma@example.in",
+      "posted_at": "2026-12-04T09:00:00+00:00",
+      "description": "Urgent requirement for Java Developer in Pune, India. Spring Boot and Microservices. C2C ok. Mail rahul.verma@example.in."
+    },
+    {
+      "external_id": "sample-005",
+      "url": "https://jobs.example.com/posts/sample-005",
+      "title": "Java consultants available - hotlist",
+      "company": "Bench Staffing LLC",
+      "location": "USA",
+      "employment_type": "Contract",
+      "contact_name": "Sam Patel",
+      "contact_email": "sam.patel@example.com",
+      "posted_at": "2026-12-04T11:00:00+00:00",
+      "description": "Please find our hotlist. We have Java and .NET consultants available on my bench for C2C roles. Reach out to sam.patel@example.com for resumes."
+    },
+    {
+      "external_id": "sample-006",
+      "url": "https://jobs.example.com/posts/sample-006",
+      "title": "QA Automation Engineer",
+      "company": "Initech",
+      "location": "Charlotte, NC",
+      "employment_type": "Contract",
+      "contact_name": "Dana White",
+      "contact_email": "dana.white@example.com",
+      "posted_at": "2026-12-04T10:00:00+00:00",
+      "description": "C2C contract for QA Automation Engineer with Selenium, Cucumber and Java. Charlotte, NC hybrid. Email dana.white@example.com."
+    },
+    {
+      "external_id": "sample-007",
+      "url": "https://jobs.example.com/posts/sample-007",
+      "title": "Backend Engineer (Java/Kotlin)",
+      "company": "Umbrella Health",
+      "location": "Chicago, IL",
+      "employment_type": "Full-time",
+      "contact_name": "Mark Lee",
+      "contact_email": "mark.lee@example.com",
+      "posted_at": "2026-12-02T16:45:00+00:00",
+      "description": "Full time only, W2 only - no C2C. Backend Engineer with Java, Kotlin, Spring Boot. Chicago, IL onsite."
+    },
+    {
+      "external_id": "sample-008",
+      "url": "https://jobs.example.com/posts/sample-008",
+      "title": "Data Engineer",
+      "company": "Maple Data Corp",
+      "location": "Toronto, ON, Canada",
+      "employment_type": "Contract",
+      "contact_name": "Emily Roy",
+      "contact_email": "emily.roy@example.ca",
+      "posted_at": "2026-12-04T14:20:00+00:00",
+      "description": "Contract Data Engineer in Toronto, Canada. Spark, Airflow, Snowflake. Incorporated contractors welcome. Email emily.roy@example.ca."
+    }
+  ]
+}

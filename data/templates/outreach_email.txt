@@ -1,0 +1,21 @@
+Subject: $job_title - $candidate_name ($candidate_headline) | C2C
+$greeting
+
+I came across your opening for $job_title$company_clause$location_clause and wanted to introduce $candidate_name, a $primary_role$experience_clause whom I represent on a C2C basis.
+
+$hook
+
+Quick details:
+- Location: $candidate_location$relocation_clause
+- Work authorization: $work_authorization
+- Availability: $availability
+
+I've attached $candidate_first_name's resume. Would you be open to a quick call to discuss the role?
+
+Best regards,
+$sender_name
+$sender_company_line$sender_phone_line$sender_email
+
+--
+$postal_address
+$optout_line
